@@ -30,6 +30,24 @@ This academic project focuses on the processing, analysis and visualization of h
 
 Data loading, preprocessing, temporal aggregation and visualization using Python.
 
+## Data Visualization & Results
+
+### Global COVID-19 Deaths
+
+![Global COVID-19 Deaths](global_deaths.png)
+
+Note: The original chart aggregates cumulative death counts
+rather than annual deaths.
+
+### COVID-19 Data in European Countries
+
+![European COVID-19 Data](europe_case_status.png)
+
+### Monthly COVID-19 Cases in Greece
+
+![Monthly Cases in Greece](greece_monthly_cases.png)
+
+
 ## Limitations
 
 The original annual mortality calculation requires revision because it aggregates cumulative death counts. The datasets contain historical observations through 2023.
